@@ -9,5 +9,5 @@ Calculate that perfect numbers you need to put into Humble Bundle sliders.
 ## Code architecture
 * This project is based on [Foundation for Sites](http://foundation.zurb.com/sites.html).
 * Main code files
-* * src/assets/js/bundlecalculator.js - The controller
-* * src/pages/index.html - The view
+  * src/assets/js/bundlecalculator.js - The controller
+  * src/pages/index.html - The view
